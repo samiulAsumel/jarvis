@@ -188,3 +188,7 @@ MIT — do whatever you want with it.
 <div align="center">
 <sub>Built with FastAPI · Groq · OpenRouter · Ollama · NixOS · marked.js · highlight.js</sub>
 </div>
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
